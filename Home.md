@@ -1,5 +1,3 @@
-Welcome to the Gulp wiki!
-
 # Gulp - A Clone of Yelp
 
 Gulp is an MVP clone of the [Yelp](https://www.yelp.com/) web application. This current version allows users to browse, list, and review various businesses as well as update/delete any businesses and/or reviews they post. 
