@@ -40,7 +40,7 @@
 
 * [ CREATE ] : Logged-in users can create menu items for business listings belonging to their account.
 * [ READ ] : Users can view the menu items of any listed business.
-* [ DELETE ] : Logged-in users can delete any menu items belonging to a business listings created/posted from their account.
+* [ DELETE ] : Logged-in users can delete any menu items belonging to a business listing created/posted from their account.
 
 ---
 
