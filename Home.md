@@ -10,11 +10,11 @@ Gulp was developed by [Matt Fong](https://github.com/matt-fong), [Tom Bluher](ht
 ## Site Resources: 
 
 * [Gulp Live Link]()
-* [API Routes] https://github.com/tbluher14/Gulp/wiki/Database-Schema
-* [Database Schema] https://github.com/tbluher14/Gulp/wiki/Database-Schema
-* [MVP Features] https://github.com/tbluher14/Gulp/wiki/MVP-Features
-* [React State Shape] https://github.com/tbluher14/Gulp/wiki/React-State-Shape
-* [User Stories] https://github.com/tbluher14/Gulp/wiki/User-Stories
+* [API Routes](https://github.com/tbluher14/Gulp/wiki/API-Routes)
+* [Database Schema](https://github.com/tbluher14/Gulp/wiki/Database-Schema)
+* [MVP Features](https://github.com/tbluher14/Gulp/wiki/MVP-Features)
+* [React State Shape](https://github.com/tbluher14/Gulp/wiki/React-State-Shape)
+* [User Stories](https://github.com/tbluher14/Gulp/wiki/User-Stories)
 
 Frontend:
 
