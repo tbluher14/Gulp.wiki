@@ -1,6 +1,6 @@
 # Gulp - A Clone of Yelp
 
-Gulp is an MVP clone of the [Yelp](https://www.yelp.com/) web application. This current version allows users to browse, list, and review various businesses as well as update/delete any businesses and/or reviews they post. 
+[Gulp](https://gulped.herokuapp.com/) is an MVP clone of the [Yelp](https://www.yelp.com/) web application. This current version allows users to browse, list, and review various businesses as well as update/delete any businesses and/or reviews they post. 
 
 Gulp was developed by [Matt Fong](https://github.com/matt-fong), [Tom Bluher](https://github.com/tbluher14), and [Willard Marett](https://github.com/codewjm)
 
