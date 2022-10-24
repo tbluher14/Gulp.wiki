@@ -36,4 +36,47 @@ Hosted On:
 
 ![image](https://user-images.githubusercontent.com/20654267/192156972-28d4bd6a-7012-4d73-8bbd-105cfba12108.png)
 
-## Build Steps:
+## Features: 
+## Login or Signup as a New User: 
+
+<img width="578" alt="Screen Shot 2022-10-21 at 11 44 14 AM" src="https://user-images.githubusercontent.com/97054477/197257397-70e39350-5101-4aac-889b-9c408cd65eff.png">
+
+- Sign up for our site with a valid email and user name and have access to all of Gulped's functionality
+
+<img width="577" alt="Screen Shot 2022-10-21 at 11 44 04 AM" src="https://user-images.githubusercontent.com/97054477/197257179-7cb27071-df91-428e-a458-2f7202830e56.png">
+
+- You can use you newly created account to log in
+- Or you can log in as a demo user 
+
+## Create/Edit/Delete A Business: 
+
+<img width="578" alt="Screen Shot 2022-10-21 at 11 49 19 AM" src="https://user-images.githubusercontent.com/97054477/197259137-425cb957-809c-4bac-b063-637dac491d65.png">
+
+- List your business on Gulped! Fill out the required fields and click submit to be taken to your newly created Gulped page
+
+<img width="524" alt="Screen Shot 2022-10-21 at 12 00 17 PM" src="https://user-images.githubusercontent.com/97054477/197259919-386510f8-255c-45e4-b5c2-2f4cbf9f3bc5.png">
+
+- Make edits to your business as things change! 
+
+## Add/Delete Menu Items as a Business Owner: 
+
+<img width="294" alt="Screen Shot 2022-10-21 at 12 01 31 PM" src="https://user-images.githubusercontent.com/97054477/197260221-9220b1fb-0fc5-4594-b17b-f493179115b8.png">
+
+- After listing your business, you'll want to let other users know what all you offer! 
+
+<img width="615" alt="Screen Shot 2022-10-21 at 12 00 59 PM" src="https://user-images.githubusercontent.com/97054477/197260222-233f0ddf-5059-4fae-8194-7735a312265a.png">
+
+- List your businesses's delicious menu items with their menu name, price, and a valid image url displaying the food! 
+
+## Add Review: 
+
+<img width="585" alt="Screen Shot 2022-10-21 at 12 05 53 PM" src="https://user-images.githubusercontent.com/97054477/197260960-8da31701-4d13-4fb6-a67d-7f3da354c90a.png">
+
+- Check out other user's establishments and if you see one you've been to, leave them a review letting them know how your expierence was! 
+
+## Edit/Delete A Review:
+
+<img width="343" alt="Screen Shot 2022-10-21 at 12 06 43 PM" src="https://user-images.githubusercontent.com/97054477/197261071-c2e4829d-3fac-4814-8433-09422d605708.png">
+
+- If you change your mind on a business and would like to change or remove your review, no worries, just click edit or delete review! 
+
