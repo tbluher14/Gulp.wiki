@@ -7,7 +7,7 @@ Gulp was developed by [Matt Fong](https://github.com/matt-fong), [Tom Bluher](ht
 
 ## Site Resources: 
 
-* [Gulp Live Link]()
+* [Gulp Live Link](https://gulped.onrender.com/)
 * [API Routes](https://github.com/tbluher14/Gulp/wiki/API-Routes)
 * [Database Schema](https://github.com/tbluher14/Gulp/wiki/Database-Schema)
 * [MVP Features](https://github.com/tbluher14/Gulp/wiki/MVP-Features)
